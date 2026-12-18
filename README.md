@@ -1,7 +1,6 @@
 # Module-12
 
-# Name: Joshna.M
-# Reference Number: 212225230118
+
 
 # EXP NO: 26 – C Program to Display Stack Elements Using Linked List
 # Aim
